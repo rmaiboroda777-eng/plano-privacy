@@ -185,7 +185,7 @@
     </div>
     <p class="eyebrow">Privacy Policy</p>
     <h1>Your plans stay on your planet.</h1>
-    <p class="lede">Plano is built on-device first: your tasks, notes, and API keys live on your phone, not on a server we run. Here's exactly what the app collects, why, and where anything that does leave your device goes.</p>
+    <p class="lede">Plano is built on-device first: your tasks, notes, and API keys live on your phone. Plano has no server of its own at all. Here's exactly what the app collects, why, and where anything that does leave your device goes.</p>
     <div class="meta">
       <span><b>Effective date:</b> July 29, 2026</span>
       <span>Applies to the Plano (AutoPlanner) Android app</span>
@@ -217,15 +217,15 @@
       <h2 class="sec"><span class="num">01</span>Overview</h2>
       <p>Plano ("Plano," "the app," "we," "us") is a voice-driven daily planner for Android: calendar, tasks, notes, an AI chat assistant, weather, an e-book reader, and focus/sleep timers. It's built by Ruslan Maiboroda (contact: <a href="mailto:r.maiboroda777@gmail.com">r.maiboroda777@gmail.com</a>).</p>
       <p>This policy explains what data the app collects, why, where it goes, and what control you have over it.</p>
-      <p class="tldr"><b>The short version:</b> almost everything Plano stores lives only on your device. The app has no user accounts and runs no backend server of its own, and we never sell your data. The main things that <em>do</em> leave your device are: weather lookups, AI chat sent to the provider you choose, ads, and an optional backup to your <em>own</em> Google account — each described in detail below.</p>
+      <p class="tldr"><b>The short version:</b> almost everything Plano stores lives only on your device. The app has no user accounts and no server or backend of its own whatsoever, and we never sell your data. The main things that <em>do</em> leave your device are: weather lookups, AI chat sent to the provider you choose, ads, and an optional backup to your <em>own</em> Google account — each described in detail below.</p>
     </section>
 
     <section id="collect">
       <h2 class="sec"><span class="num">02</span>Information We Collect</h2>
 
       <h3>2.1 &nbsp;Data you create in the app</h3>
-      <p>Tasks, notes, chat messages, reminders, focus-session history, remembered facts, and reading progress are created by you and stored in a local database on your device. We never see this content — it isn't uploaded to any server we control.</p>
-      <div class="note"><span class="ic">↺</span><span>If you leave Android's system backup on for Plano, a copy of this on-device data (tasks, notes, reminders, remembered facts, book list) may be backed up to <b>your own Google account</b> via <b>Android Auto Backup</b>, so you can restore it on a new device. This is handled by Android and Google — not by a server we operate — and is covered in <a href="#where">§5</a>. Your saved AI API keys are <b>excluded</b> from this backup.</span></div>
+      <p>Tasks, notes, chat messages, reminders, focus-session history, remembered facts, and reading progress are created by you and stored in a local database on your device. We never see this content — Plano has no server of its own, so it is never uploaded to us.</p>
+      <div class="note"><span class="ic">↺</span><span>If you leave Android's system backup on for Plano, a copy of this on-device data (tasks, notes, reminders, remembered facts, book list) may be backed up to <b>your own Google account</b> via <b>Android Auto Backup</b>, so you can restore it on a new device. This is handled by Android and Google — Plano itself runs no server — and is covered in <a href="#where">§5</a>. Your saved AI API keys are <b>excluded</b> from this backup.</span></div>
 
       <h3>2.2 &nbsp;Location (approximate)</h3>
       <p>If you grant the "approximate location" permission, Plano uses it to fetch weather for your area from Open-Meteo (see <a href="#third-party">§4</a>). If you decline, you can instead type a city name manually in Settings and the app will use that. Location is used live for each weather request; the app does not log a history of where you've been.</p>
@@ -234,7 +234,7 @@
       <p>Tapping the microphone lets you speak commands or dictate notes/tasks. Audio is converted to text using your device's built-in speech-recognition service (on most Android phones this is Google's system recognizer, which may process audio on Google's servers under Google's own privacy policy — Plano does not operate this service). Plano itself does not record or store raw audio; only the resulting text is kept, and only on your device.</p>
 
       <h3>2.4 &nbsp;AI chat content</h3>
-      <p>The in-app AI assistant works with a provider you configure yourself — Google Gemini, Groq, and/or OpenAI — using an API key you enter in Settings. When you chat with the assistant, the message text (plus relevant context so it can answer sensibly — such as your tasks, notes, book list, and facts the assistant has remembered about you) is sent directly from your device to that provider using your key. We do not run a server in between and do not receive a copy. Handling of that data once it reaches the provider is governed by that provider's own privacy policy (see <a href="#third-party">§4</a>).</p>
+      <p>The in-app AI assistant works with a provider you configure yourself — Google Gemini, Groq, and/or OpenAI — using an API key you enter in Settings. When you chat with the assistant, the message text (plus relevant context so it can answer sensibly — such as your tasks, notes, book list, and facts the assistant has remembered about you) is sent directly from your device to that provider using your key. Plano has no server sitting in between, so we never receive a copy. Handling of that data once it reaches the provider is governed by that provider's own privacy policy (see <a href="#third-party">§4</a>).</p>
 
       <h3>2.5 &nbsp;Calendar</h3>
       <p>If you enable calendar sync, Plano reads and writes events to your device's calendar app so tasks stay in sync. This stays on-device / within your existing calendar account (e.g., the Google Calendar account already on your phone) — Plano doesn't separately transmit this data anywhere.</p>
@@ -296,8 +296,8 @@
 
     <section id="where">
       <h2 class="sec"><span class="num">05</span>Where Your Data Lives</h2>
-      <p>Plano stores its data in a local database and private app storage <strong>on your device</strong> — nothing is mirrored to a cloud service <em>we</em> operate. There is no Plano account and no Plano server holding your content.</p>
-      <p><strong>Optional Android backup.</strong> Android's built-in Auto Backup may copy Plano's on-device data (tasks, notes, reminders, remembered facts, book list) to <strong>your own Google account / Google Drive backup</strong>, so that reinstalling or moving to a new device can restore your data. This is a device/OS feature — the backup lives in your Google account under Google's terms, not on any server we run. You can turn system backup on or off in <em>Android Settings → System → Backup</em>. Your Pro/trial status and per-device UI settings are deliberately excluded from backup.</p>
+      <p>Plano stores its data in a local database and private app storage <strong>on your device</strong> — Plano has no server, backend, or cloud service of its own — nothing is mirrored to us. There is no Plano account and no Plano server anywhere holding your content.</p>
+      <p><strong>Optional Android backup.</strong> Android's built-in Auto Backup may copy Plano's on-device data (tasks, notes, reminders, remembered facts, book list) to <strong>your own Google account / Google Drive backup</strong>, so that reinstalling or moving to a new device can restore your data. This is a device/OS feature — the backup lives in your Google account under Google's terms — Plano has no server of its own involved. You can turn system backup on or off in <em>Android Settings → System → Backup</em>. Your Pro/trial status and per-device UI settings are deliberately excluded from backup.</p>
       <p><strong>API keys.</strong> AI provider API keys you enter are stored using Android's encrypted storage (AES-256, backed by your device's hardware keystore where available). They never leave your device except as part of a direct request to the provider they belong to, and they are <strong>excluded from Android Auto Backup</strong> — so they are never copied to your cloud backup.</p>
     </section>
 
