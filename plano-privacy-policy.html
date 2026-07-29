@@ -137,6 +137,16 @@
   }
   .tldr b{color:var(--primary-deep)}
 
+  /* Prominent 'no servers' statement in the masthead */
+  .noserver{
+    display:flex;gap:13px;align-items:flex-start;
+    background:var(--primary-wash);border:1px solid #D9D6F6;border-radius:14px;
+    padding:16px 19px;margin:20px 0 4px;font-size:16.5px;color:var(--primary-deep);
+    max-width:64ch;
+  }
+  .noserver .ic{flex:0 0 auto;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:18px;line-height:1.5}
+  .noserver b{color:var(--primary-deep);font-weight:600}
+
   /* Callout for the important disclosures */
   .note{
     display:flex;gap:13px;background:var(--accent-wash);
@@ -185,7 +195,8 @@
     </div>
     <p class="eyebrow">Privacy Policy</p>
     <h1>Your plans stay on your planet.</h1>
-    <p class="lede">Plano is built on-device first: your tasks, notes, and API keys live on your phone. Plano has no server of its own at all. Here's exactly what the app collects, why, and where anything that does leave your device goes.</p>
+    <p class="lede">Plano is built on-device first: your tasks, notes, and API keys live on your phone. Here's exactly what the app collects, why, and where anything that does leave your device goes.</p>
+    <div class="noserver"><span class="ic">◇</span><span><b>No servers — none at all.</b> Neither Plano nor its developer operates any server, backend, cloud, or database of our own. There is nothing for your content to be uploaded to on our side. Anything that leaves your device goes <b>directly</b> to a third-party service you choose (an AI provider, weather, ads) or to your <b>own</b> Google account — never to us.</span></div>
     <div class="meta">
       <span><b>Effective date:</b> July 29, 2026</span>
       <span>Applies to the Plano (AutoPlanner) Android app</span>
@@ -217,7 +228,7 @@
       <h2 class="sec"><span class="num">01</span>Overview</h2>
       <p>Plano ("Plano," "the app," "we," "us") is a voice-driven daily planner for Android: calendar, tasks, notes, an AI chat assistant, weather, an e-book reader, and focus/sleep timers. It's built by Ruslan Maiboroda (contact: <a href="mailto:r.maiboroda777@gmail.com">r.maiboroda777@gmail.com</a>).</p>
       <p>This policy explains what data the app collects, why, where it goes, and what control you have over it.</p>
-      <p class="tldr"><b>The short version:</b> almost everything Plano stores lives only on your device. The app has no user accounts and no server or backend of its own whatsoever, and we never sell your data. The main things that <em>do</em> leave your device are: weather lookups, AI chat sent to the provider you choose, ads, and an optional backup to your <em>own</em> Google account — each described in detail below.</p>
+      <p class="tldr"><b>The short version:</b> almost everything Plano stores lives only on your device. The app has no user accounts, and <b>neither Plano nor its developer runs any server or backend at all</b>, so your content has nowhere to be sent to us. We never sell your data. The main things that <em>do</em> leave your device are: weather lookups, AI chat sent to the provider you choose, ads, and an optional backup to your <em>own</em> Google account — each described in detail below.</p>
     </section>
 
     <section id="collect">
@@ -296,7 +307,7 @@
 
     <section id="where">
       <h2 class="sec"><span class="num">05</span>Where Your Data Lives</h2>
-      <p>Plano stores its data in a local database and private app storage <strong>on your device</strong> — Plano has no server, backend, or cloud service of its own — nothing is mirrored to us. There is no Plano account and no Plano server anywhere holding your content.</p>
+      <p>Plano stores its data in a local database and private app storage <strong>on your device</strong> — Neither Plano nor its developer runs any server, backend, or cloud service — nothing is mirrored to us, because there is nowhere on our side for it to go. There is no Plano account and nothing of ours holding your content anywhere.</p>
       <p><strong>Optional Android backup.</strong> Android's built-in Auto Backup may copy Plano's on-device data (tasks, notes, reminders, remembered facts, book list) to <strong>your own Google account / Google Drive backup</strong>, so that reinstalling or moving to a new device can restore your data. This is a device/OS feature — the backup lives in your Google account under Google's terms — Plano has no server of its own involved. You can turn system backup on or off in <em>Android Settings → System → Backup</em>. Your Pro/trial status and per-device UI settings are deliberately excluded from backup.</p>
       <p><strong>API keys.</strong> AI provider API keys you enter are stored using Android's encrypted storage (AES-256, backed by your device's hardware keystore where available). They never leave your device except as part of a direct request to the provider they belong to, and they are <strong>excluded from Android Auto Backup</strong> — so they are never copied to your cloud backup.</p>
     </section>
